@@ -1,0 +1,1886 @@
+<!DOCTYPE HTML>
+<!--
+	TnN Gate Works - Professional Gate Installation & Service
+	Template design by TnN Gate Works based on HTML5 UP
+-->
+<html lang="en">
+	<head>
+		<title>TnN Gate Works | Licensed Gate Installation, Service & Repair (CSLB #1136814)</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="TnN Gate Works specializes in premium gate installation, service and repair for residential and commercial properties throughout San Diego and surrounding areas." />
+		<meta name="keywords" content="gates, gate installation, San Diego, wrought iron, automated gates, security gates, driveway gates, gate repair, gate service" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome 6 CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+/* Special class for TnN branding */
+.tnn-brand {
+  text-transform: none !important;
+}
+.tnn-brand .middle-n {
+  text-transform: lowercase !important;
+}
+
+:root {
+  --primary: #602d80; /* Dark Purple */
+  --primary-light: #7e4b99;
+  --secondary: #1a1a1a; /* Almost Black */
+  --secondary-light: #232323;
+  --accent: #e7c44c; /* Gold */
+  --accent-dark: #c9a430;
+  --text-light: #ffffff;
+  --text-dark: #e0e0e0;
+  --shadow-small: 0 2px 10px rgba(0,0,0,0.1);
+  --shadow-medium: 0 5px 15px rgba(0,0,0,0.15);
+  --shadow-large: 0 10px 25px rgba(0,0,0,0.2);
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+/* Smooth scrolling for the entire page */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Raleway', sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+
+/* Better section spacing and transitions */
+section {
+  position: relative;
+  padding: 6rem 2rem !important;
+  overflow: hidden;
+  transition: all var(--transition-medium);
+}
+
+section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0) 100%);
+  opacity: 0.5;
+  z-index: 0;
+}
+
+section > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Header styles */
+header.major {
+  margin-bottom: 3rem;
+}
+
+header.major h2 {
+  position: relative;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+header.major h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+  border-radius: 2px;
+  transition: width var(--transition-medium), background var(--transition-medium);
+}
+
+header.major:hover h2::after {
+  width: 120px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--primary) 100%);
+}
+
+/* Enhanced social icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: var(--text);
+  background: var(--secondary);
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-small);
+  text-decoration: none;
+  transform: translateY(0);
+  position: relative;
+  overflow: hidden;
+}
+
+.social-icons a::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--primary);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all var(--transition-medium);
+  z-index: -1;
+  border-radius: 50%;
+}
+
+.social-icons a i {
+  position: relative;
+  z-index: 2;
+  transition: all var(--transition-medium);
+}
+
+.social-icons a.fab.fa-facebook-f { background: #3b5998; }
+.social-icons a.fab.fa-instagram { background: #e4405f; }
+.social-icons a.fab.fa-linkedin-in { background: #0077b5; }
+.social-icons a.fab.fa-yelp { background: #d32323; }
+.social-icons a.fab.fa-houzz { background: #4dbc15; }
+.social-icons a.fas.fa-location-dot { background: #4285f4; }
+.social-icons a.fas.fa-envelope { background: var(--secondary); }
+.social-icons a.fas.fa-phone { background: var(--primary); }
+
+.social-icons a:hover, .social-icons a:focus {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-medium);
+  background: linear-gradient(135deg, var(--accent) 40%, var(--primary) 100%) !important;
+}
+
+.social-icons a:hover::before, .social-icons a:focus::before {
+  opacity: 1;
+  transform: scale(1);
+  background: linear-gradient(135deg, var(--primary) 40%, var(--accent) 100%);
+}
+
+.social-icons a:hover i, .social-icons a:focus i {
+  color: var(--secondary);
+}
+
+/* Button styles */
+.button {
+  background: linear-gradient(90deg, var(--primary) 70%, var(--accent) 100%);
+  color: var(--secondary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 1em 2em;
+  border-radius: 4px;
+  border: none;
+  transition: all var(--transition-medium);
+  box-shadow: var(--shadow-small);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--primary-dark) 100%);
+  transition: all var(--transition-medium);
+  z-index: -1;
+}
+
+.button:hover, .button:focus {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-medium);
+  color: var(--accent);
+  background: linear-gradient(90deg, var(--accent) 0%, var(--primary) 100%);
+}
+
+.button:hover::before, .button:focus::before {
+  left: 0;
+}
+
+
+/* Footer enhancements */
+footer#footer {
+  position: relative;
+  padding: 3rem 2rem 2rem;
+  background: linear-gradient(135deg, var(--secondary) 60%, var(--accent-dark) 100%);
+  border-top: 4px solid var(--primary);
+}
+
+footer .social-icons {
+  margin-bottom: 2rem;
+}
+
+#copyright {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  background: var(--secondary-dark);
+}
+
+#copyright ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  color: var(--text-dark);
+}
+
+/* Services Features Grid */
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+}
+.features li {
+  flex: 1 1 220px;
+  min-width: 200px;
+  max-width: 270px;
+  background: linear-gradient(135deg, var(--secondary-light) 70%, var(--background-light) 100%);
+  border: 2px solid #333;
+  border-radius: 16px;
+  padding: 2.2rem 1.2rem 1.8rem 1.2rem;
+  margin: 0;
+  text-align: center;
+  box-shadow: var(--shadow-small);
+  transition: transform 0.22s, box-shadow 0.22s, border-color 0.22s, background 0.22s;
+  position: relative;
+  z-index: 1;
+}
+.features li:hover, .features li:focus {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: var(--shadow-large);
+  border-color: var(--primary);
+  background: linear-gradient(135deg, var(--secondary) 60%, var(--primary-dark) 100%);
+}
+.features .icon {
+  display: block;
+  font-size: 2.5rem !important;
+  color: #bbb;
+  margin-bottom: 1.2rem;
+  transition: color 0.22s;
+}
+.features li:hover .icon, .features li:focus .icon {
+  color: var(--primary);
+}
+.features h3 {
+  font-size: 1.25rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+@media (max-width: 900px) {
+  .features {
+    gap: 1rem;
+  }
+  .features li {
+    min-width: 160px;
+    max-width: 100%;
+    padding: 1.5rem 0.7rem 1.2rem 0.7rem;
+  }
+}
+@media (max-width: 600px) {
+  .features {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .features li {
+    min-width: unset;
+    max-width: unset;
+    margin-bottom: 1.2rem;
+  }
+}
+
+/* Fix to remove inline margin stylings */
+#footer .social-icons[style] {
+  margin-bottom: 2rem !important;
+}
+</style>
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+		<div id="wrapper" class="fade-in">
+
+
+<!-- ================= HERO SECTION ================= -->
+<section id="hero" class="main special" style="background: #181818 url('images/bg.jpg') center/cover repeat; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+    <!-- Logo only (bigger size) -->
+    <img src="images/TNNG_Logo_White.svg" alt="TnN Gate Works Logo" style="max-width:320px; margin-bottom: 1rem;">
+
+    <p class="tagline" style="color: #e0e0e0; font-size: 1.7rem; margin-top:0; line-height: 1.5; font-weight: 500; letter-spacing: 1.5px; text-shadow: 0 0 10px rgba(255,255,255,0.3); background: -webkit-linear-gradient(#ffffff, #a0a0a0); background: linear-gradient(to bottom, #ffffff, #a0a0a0); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; font-family: 'Montserrat', sans-serif;">Gate Installation, Service, <br class="mobile-break">Maintenance & Repair</p>
+    
+    <style>
+        .tagline {
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+        
+        .mobile-break {
+            display: none;
+        }
+        
+        @media screen and (max-width: 768px) {
+            .tagline {
+                font-size: 1.2rem !important;
+                max-width: 90%;
+                margin: 0.5rem auto 0;
+            }
+            .mobile-break {
+                display: inline;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            .tagline {
+                font-size: 1.1rem !important;
+            }
+        }
+    </style>
+    <!-- Button group for all main sections, styled for visibility and mobile -->
+    <!-- Button group for all main sections, styled for visibility and mobile -->
+    <div class="hero-btn-group">
+        <a href="#hero" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">HOME</a>
+        <a href="#about" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">ABOUT</a>
+        <a href="#services" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">SERVICES</a>
+        <a href="#gallery" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">GALLERY</a>
+        <a href="#social" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">SOCIAL</a>
+        <a href="#contact" class="button scrolly hero-btn" style="background: linear-gradient(to bottom, #602d80, #4d2366); color: #e6e6e6; border: 1px solid rgba(231, 196, 76, 0.3); font-weight: 600; text-shadow: 0 0 10px rgba(255,255,255,0.5), 0 0 20px rgba(255,255,255,0.3); letter-spacing: 1px;">CONTACT</a>
+    </div>
+
+    <div style="margin-top: 1.5rem;">
+        <a href="https://ember-link.com/card/8zrvj.vcf" class="button scrolly gold-btn" style="background: linear-gradient(165deg, #fff4d4 0%, #e7c44c 48%, #b39329 50%, #e7c44c 52%, #f8e698 100%); color: #232323 !important; border: 1px solid rgba(255,255,255,0.5); min-width: 240px; width: auto; font-size: 0.9rem; font-weight: 600; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.7), inset 0 -1px 2px rgba(0,0,0,0.1); padding: 0.85em 1.5em; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-shadow: 0 1px 1px rgba(255,255,255,0.5); letter-spacing: 2px; outline: none; overflow: hidden; background-size: 200% 100%; background-position: center; position: relative; text-transform: uppercase;">
+            <i class="fas fa-address-card" style="margin-right: 0.5rem;"></i>Save our contact
+        </a>
+    </div>
+    <style>
+      .gold-btn:hover, .gold-btn:focus {
+        background: linear-gradient(165deg, #fff4d4 0%, #f8e698 38%, #e7c44c 40%, #c9a831 48%, #b39329 50%, #c9a831 52%, #e7c44c 60%, #f8e698 70%, #fff4d4 100%);
+        background-size: 200% 100%;
+        background-position: right center;
+        color: #232323 !important;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.3), inset 0 1px 3px rgba(255,255,255,0.9), inset 0 -1px 2px rgba(0,0,0,0.25);
+        transform: translateY(-2px);
+        border-color: rgba(255,255,255,0.8);
+        text-shadow: 0 1px 2px rgba(255,255,255,0.7);
+      }
+      
+      .gold-btn:active {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      }
+      
+      .gold-btn::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -150%;
+        width: 200%;
+        height: 100%;
+        background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%);
+        transform: skewX(-25deg);
+        transition: all 0.6s ease;
+      }
+      
+      .gold-btn:hover::after {
+        left: 100%;
+        transition: all 0.8s ease;
+      }
+    </style>
+    <!--
+      COLOR THEME: To update the site colors, change the values in the <style> block below.
+      Primary: #18bfef (bright blue from logo)
+      Secondary/Dark: #232323
+      Accent (gold): #e7c44c
+      Purple: #7e4b99
+      White: #fff
+      Black: #181818
+    -->
+    <style>
+      body, #wrapper {
+        background: #181818 !important;
+        color: #fff;
+      }
+      #hero {
+        background: #181818 url('images/bg.jpg') center/cover repeat;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-btn-group {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.5rem;
+        justify-content: center;
+        margin-top: 2rem;
+        width: 100%;
+        max-width: 1000px;
+        overflow-x: auto;
+        padding: 0.5rem;
+      }
+      .hero-btn {
+        background: linear-gradient(165deg, #ffffff 0%, #c0c0c0 48%, #8e8e8e 50%, #c0c0c0 52%, #e8e8e8 100%);
+        color: #232323 !important;
+        border: 1px solid rgba(255,255,255,0.5);
+        min-width: 120px;
+        width: 140px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.7), inset 0 -1px 2px rgba(0,0,0,0.1);
+        padding: 0.85em 0.8em;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all var(--transition-medium);
+        text-shadow: 0 1px 1px rgba(255,255,255,0.5);
+        letter-spacing: 1px;
+        outline: none;
+        overflow: hidden;
+        /* Metal look */
+        background-size: 200% 100%;
+        background-position: center;
+        position: relative;
+        /* Chrome effect */
+        backdrop-filter: blur(5px);
+        /* Metal emboss effect */
+        text-transform: uppercase;
+        letter-spacing: 2px;
+      }
+      .hero-btn:hover, .hero-btn:focus {
+        background: linear-gradient(165deg, #ffffff 0%, #e0e0e0 38%, #c0c0c0 40%, #a0a0a0 48%, #787878 50%, #a0a0a0 52%, #c0c0c0 60%, #e0e0e0 70%, #ffffff 100%);
+        background-size: 200% 100%;
+        background-position: right center;
+        color: var(--secondary) !important;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.3), inset 0 1px 3px rgba(255,255,255,0.9), inset 0 -1px 2px rgba(0,0,0,0.25);
+        transform: translateY(-2px);
+        border-color: rgba(255,255,255,0.8);
+        text-shadow: 0 1px 2px rgba(255,255,255,0.7);
+      }
+      
+      .hero-btn:active {
+        transform: translateY(-1px);
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+      }
+      
+      .hero-btn::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -150%;
+        width: 200%;
+        height: 100%;
+        background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%);
+        transform: skewX(-25deg);
+        transition: all 0.6s ease;
+      }
+      
+      .hero-btn:hover::after {
+        left: 100%;
+        transition: all 0.8s ease;
+      }
+      @media (max-width: 650px) {
+        .hero-btn-group {
+          flex-direction: column;
+          align-items: center;
+        }
+        .hero-btn {
+          width: 90vw;
+          min-width: 0;
+          font-size: 1.05rem;
+        }
+      }
+      /* Accent elements (borders, highlights) */
+      .accent {
+        color: #e7c44c;
+      }
+      /* Example: Use .accent on text or icons for gold highlight */
+    </style>
+    <!-- Logo-based professional background -->
+    <div class="logo-bg" style="position:absolute; top:0; left:0; width:100%; height:100%; z-index:0; pointer-events:none; overflow: hidden;">
+        <!-- Large logo in center with opacity -->
+        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(2.2); opacity: 0.07;">
+            <img src="images/TNNG_Logo_White.svg" alt="TnN Gate Works Logo" style="max-width: 300px;">
+        </div>
+        <!-- Diagonal repeated subtle logos -->
+        <div class="logo-pattern" style="position: absolute; top: -50px; left: -50px; width: calc(100% + 100px); height: calc(100% + 100px); background: url('images/TNNG_Logo_White.svg') repeat; background-size: 80px; opacity: 0.03; transform: rotate(15deg);"></div>
+    </div>
+</section>
+<!-- Hero section: clean, centered, simple, and mobile-optimized -->
+
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about" class="main special" style="padding: 6rem 2rem; background: #222; color: #fff;">
+    <header class="major">
+        <h2 style="margin-bottom: 1.5rem; position: relative;">ABOUT <span class="tnn-brand">T<span class="middle-n">n</span>N</span> GATE WORKS
+            <span style="display: block; width: 80px; height: 3px; background: #e7c44c; margin: 0.8rem auto 0;"></span>
+        </h2>
+    </header>
+    <div style="max-width: 900px; margin: 0 auto; text-align: center; line-height: 1.6;">
+        <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">
+            Welcome to TnN Gate Works – your trusted partner for gate installation, service, repairs, and maintenance. We combine craftsmanship, durability, and style to bring security and curb appeal to your property.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem; font-size: 1.1rem;">
+            TnN Gate Works is a locally-owned business dedicated to top-tier gate solutions. With years of experience, we take pride in our attention to detail, reliable service, and lasting results.
+        </p>
+        
+        <p style="font-size: 1.1rem;">
+            Licensed & Insured — Contractor License <span style="color: #e7c44c; font-weight: 600;">#1136814</span>
+        </p>
+    </div>
+</section>
+
+<!-- ================= SERVICES SECTION ================= -->
+<section id="services" class="main special" style="background: linear-gradient(135deg, var(--secondary) 80%, var(--secondary-light) 100%); color: #fff; padding: 5rem 2rem;">
+    <header class="major">
+        <h2>Services We Offer</h2>
+        <div style="width: 150px; height: 4px; background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%); margin: 0 auto; border-radius: 2px; margin-top: 0.5rem;"></div>
+        <p style="color: var(--text-dark); max-width: 800px; margin: 1.5rem auto 3rem; font-family: 'Raleway', sans-serif;">
+            At TnN Gate Works, we proudly serve all of San Diego County with expert gate solutions for residential, commercial, and industrial properties. Whether you need a stylish custom entry gate or a fully automated security system, we deliver durable craftsmanship and dependable service throughout the region.
+        </p>
+    </header>
+    
+    <div class="service-grid">
+
+        <!-- Installation Card -->
+        <div class="service-card" style="background: rgba(0,0,0,0.5); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: all 0.3s ease; position: relative; border: 1px solid rgba(126, 75, 153, 0.3);">
+            <div class="service-header expandable-header" style="padding: 2rem 1.5rem; text-align: center; background: #111; position: relative; cursor: pointer;">
+                <div class="service-icon" style="width: 80px; height: 80px; border-radius: 50%; background: #602d80; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; border: 2px solid #e7c44c; box-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+                    <i class="fas fa-tools" style="font-size: 2.2rem; color: #e7c44c;"></i>
+                </div>
+                <h3 style="margin: 0.5rem 0; color: #e7c44c; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 1.4rem;">
+                    INSTALLATIONS
+                    <span class="expand-icon" style="display: inline-block; margin-left: 10px; font-size: 1rem; transition: transform 0.3s ease;">
+                        <i class="fas fa-plus-circle"></i>
+                    </span>
+                </h3>
+            </div>
+            <div class="service-content" style="padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.5s ease, padding 0.3s ease;">
+                <div style="padding: 1.5rem; text-align: left;">
+                    <p style="margin-bottom: 1.5rem; color: #fff; line-height: 1.6;">
+                        At TnN Gate Works, we provide expert gate installation services for residential, commercial, and industrial properties. Whether you're looking to boost security, add convenience, or enhance curb appeal, our team ensures a smooth, precise installation from start to finish.
+                    </p>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">Our installation process includes:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>On-site consultation and measurement</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Gate preparation and installation</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Professional installation of swing, sliding, or over head gates</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Integration of automation, access control, or intercom systems</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Full testing to ensure safety, alignment, and function</span>
+                        </li>
+                    </ul>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">We install a wide range of gate types, including:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Automated systems</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Driveway, pedestrian, and perimeter gates</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Service Card -->
+        <div class="service-card" style="background: rgba(0,0,0,0.5); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: all 0.3s ease; position: relative; border: 1px solid rgba(126, 75, 153, 0.3);">
+            <div class="service-header expandable-header" style="padding: 2rem 1.5rem; text-align: center; background: #111; position: relative; cursor: pointer;">
+                <div class="service-icon" style="width: 80px; height: 80px; border-radius: 50%; background: #602d80; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; border: 2px solid #e7c44c; box-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+                    <i class="fas fa-wrench" style="font-size: 2.2rem; color: #e7c44c;"></i>
+                </div>
+                <h3 style="margin: 0.5rem 0; color: #e7c44c; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 1.4rem;">
+                    SERVICE
+                    <span class="expand-icon" style="display: inline-block; margin-left: 10px; font-size: 1rem; transition: transform 0.3s ease;">
+                        <i class="fas fa-plus-circle"></i>
+                    </span>
+                </h3>
+            </div>
+            <div class="service-content" style="padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.5s ease, padding 0.3s ease;">
+                <div style="padding: 1.5rem; text-align: left;">
+                    <p style="margin-bottom: 1rem; color: #fff; line-height: 1.6;">
+                        At TnN Gate Works, we repair, install, and maintain a wide range of gates and gate operator systems. Whether you're working with a residential swing gate or a commercial sliding system, we've got the expertise to handle it.
+                    </p>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">✅ Gate Types We Service:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Swing Gates (Single & Dual)</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sliding Gates</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cantilever Gates</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Pedestrian Gates</span>
+                        </li>
+                    </ul>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">✅ Gate Operator Brands We Service:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>LiftMaster</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Viking</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>DoorKing (DKS)</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Linear</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>FAAC</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Mighty Mule</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Nice</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>HySecurity</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Ramset</span>
+                        </li>
+                    </ul>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">✅ Access Control Systems:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Keypads</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Telephone Entry Systems</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Remote & App-Based Access</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Loop Detectors & Safety Sensors</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Solar Gate Operator Systems</span>
+                        </li>
+                    </ul>
+                    
+                    <p style="margin-top: 1.5rem; color: #fff; line-height: 1.6; font-style: italic;">
+                        If your system isn't listed, just ask — our technicians are experienced in servicing most major brands and systems.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Maintenance Card -->
+        <div class="service-card" style="background: rgba(0,0,0,0.5); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: all 0.3s ease; position: relative; border: 1px solid rgba(126, 75, 153, 0.3);">
+            <div class="service-header expandable-header" style="padding: 2rem 1.5rem; text-align: center; background: #111; position: relative; cursor: pointer;">
+                <div class="service-icon" style="width: 80px; height: 80px; border-radius: 50%; background: #602d80; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; border: 2px solid #e7c44c; box-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+                    <i class="fas fa-cogs" style="font-size: 2.2rem; color: #e7c44c;"></i>
+                </div>
+                <h3 style="margin: 0.5rem 0; color: #e7c44c; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 1.4rem;">
+                    MAINTENANCE
+                    <span class="expand-icon" style="display: inline-block; margin-left: 10px; font-size: 1rem; transition: transform 0.3s ease;">
+                        <i class="fas fa-plus-circle"></i>
+                    </span>
+                </h3>
+            </div>
+            <div class="service-content" style="padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.5s ease, padding 0.3s ease;">
+                <div style="padding: 1.5rem; text-align: left;">
+                    <p style="margin-bottom: 1.5rem; color: #fff; line-height: 1.6;">
+                        Keep your gate performing at its best with routine maintenance from TnN Gate Works. Regular upkeep extends the life of your gate, prevents costly repairs, and ensures reliable operation year-round.
+                    </p>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">Our maintenance services include:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Lubrication of hinges, chains, and moving parts</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Inspection of motors, sensors, and control boards</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Testing safety features and access systems</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Realignment and tension adjustments</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Replacement of worn or damaged components</span>
+                        </li>
+                    </ul>
+                    
+                    <p style="margin-bottom: 1rem; color: #fff; line-height: 1.6;">
+                        We service all types of gates — including automated, sliding, swing, and over head gates — for residential and commercial properties.
+                    </p>
+                    
+                    <div style="margin-top: 1.5rem; background: rgba(231, 196, 76, 0.15); padding: 1.2rem; border-radius: 8px; border-left: 3px solid #e7c44c;">
+                        <p style="color: #fff; line-height: 1.6; margin-bottom: 0.5rem; font-weight: 600;">
+                            Prevent downtime. Avoid breakdowns. Protect your investment.
+                        </p>
+                        <p style="color: #fff; line-height: 1.6; margin: 0;">
+                            Schedule a maintenance plan that fits your gate's usage and environment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Repairs Card -->
+        <div class="service-card" style="background: rgba(0,0,0,0.5); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: all 0.3s ease; position: relative; border: 1px solid rgba(126, 75, 153, 0.3);">
+            <div class="service-header expandable-header" style="padding: 2rem 1.5rem; text-align: center; background: #111; position: relative; cursor: pointer;">
+                <div class="service-icon" style="width: 80px; height: 80px; border-radius: 50%; background: #602d80; margin: 0 auto 1.2rem; display: flex; align-items: center; justify-content: center; border: 2px solid #e7c44c; box-shadow: 0 5px 15px rgba(0,0,0,0.5);">
+                    <i class="fas fa-hammer" style="font-size: 2.2rem; color: #e7c44c;"></i>
+                </div>
+                <h3 style="margin: 0.5rem 0; color: #e7c44c; font-weight: 700; font-family: 'Montserrat', sans-serif; text-transform: uppercase; font-size: 1.4rem;">
+                    REPAIRS
+                    <span class="expand-icon" style="display: inline-block; margin-left: 10px; font-size: 1rem; transition: transform 0.3s ease;">
+                        <i class="fas fa-plus-circle"></i>
+                    </span>
+                </h3>
+            </div>
+            <div class="service-content" style="padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.5s ease, padding 0.3s ease;">
+                <div style="padding: 1.5rem; text-align: left;">
+                    <p style="margin-bottom: 1.5rem; color: #fff; line-height: 1.6;">
+                        When your gate stops working or shows signs of wear, TnN Gate Works is here to help. We offer fast, reliable gate repair services to restore safety, functionality, and peace of mind.
+                    </p>
+                    
+                    <h4 style="color: #e7c44c; margin: 1.5rem 0 0.8rem; font-size: 1.1rem;">Common issues we repair:</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Gate not opening or closing properly</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Broken or bent hinges, wheels, or arms</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Damaged motors or automation systems</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Remote/keypad/intercom malfunctions</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Misalignment, sagging, or noisy operation</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Electrical or sensor failures</span>
+                        </li>
+                        <li class="service-list-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Damaged gate from vehicle impact</span>
+                        </li>
+                    </ul>
+                    
+                    <p style="margin-top: 1.5rem; color: #fff; line-height: 1.6;">
+                        Our technicians are trained to work on all types of gates — automatic, residential or commercial — and can quickly diagnose and fix the problem with quality parts and expert care.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        /* Service grid base styling */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* Service card responsive layout */
+        @media (max-width: 900px) {
+            .service-grid {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+                gap: 1.5rem;
+            }
+            
+            .service-icon {
+                width: 70px !important;
+                height: 70px !important;
+                margin: 0 auto 0.8rem !important;
+            }
+            
+            .service-icon i {
+                font-size: 1.8rem !important;
+            }
+            
+            .service-header {
+                padding: 1.5rem 1rem !important;
+            }
+            
+            .service-header h3 {
+                font-size: 1.2rem !important;
+            }
+            
+            .service-content div {
+                padding: 1.2rem !important;
+            }
+            
+            .service-list-item {
+                display: flex;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+            
+            .service-list-item i {
+                margin-top: 0.3rem;
+                flex-shrink: 0;
+            }
+            
+            .expandable-header {
+                position: relative;
+            }
+            
+            .expandable-header::after {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 1;
+            }
+        }
+        
+        /* Service card styling */
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1rem;
+            transition: all 0.3s ease;
+            z-index: 2;
+        }
+        
+        .service-header {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .service-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .expand-icon i {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            border-color: var(--primary);
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+            border-color: var(--accent);
+        }
+        
+        /* Service list item styling */
+        .service-list-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        
+        .service-list-item i {
+            color: #e7c44c;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+            width: 20px;
+            text-align: center;
+        }
+        
+        .service-list-item span {
+            color: #fff;
+        }
+        
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+    </style>
+    
+    <div style="margin-top: 3rem; text-align: center;">
+        <a href="https://ember-link.com/card/8zrvj.vcf" class="button scrolly gold-btn" style="background: linear-gradient(165deg, #fff4d4 0%, #e7c44c 48%, #b39329 50%, #e7c44c 52%, #f8e698 100%); color: #232323 !important; border: 1px solid rgba(255,255,255,0.5); min-width: 240px; width: auto; font-size: 0.9rem; font-weight: 600; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.7), inset 0 -1px 2px rgba(0,0,0,0.1); padding: 0.85em 1.5em; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-shadow: 0 1px 1px rgba(255,255,255,0.5); letter-spacing: 2px; outline: none; overflow: hidden; background-size: 200% 100%; background-position: center; position: relative; text-transform: uppercase;">
+            <i class="fas fa-address-card" style="margin-right: 0.5rem;"></i>Save our contact
+        </a>
+    </div>
+</section>
+
+<!-- ================= GALLERY SECTION ================= -->
+<section id="gallery" class="main special" style="background: linear-gradient(135deg, var(--secondary) 80%, var(--accent-dark) 100%); color: #fff; padding: 5rem 1.5rem 4rem;">
+    <header class="major">
+        <h2 style="position: relative; font-size: 2.5rem; margin-bottom: 1.5rem; text-transform: uppercase;">OUR PORTFOLIO
+            <span style="display: block; width: 100px; height: 3px; background: #e7c44c; margin: 0.8rem auto 0;"></span>
+        </h2>
+        <p style="color: #fff; max-width: 700px; margin: 0 auto 1.5rem; font-family: 'Raleway', sans-serif; font-size: 1.1rem;">Browse our recent work to see the quality, style, and functionality we bring to every job.</p>
+    </header>
+    
+    <div style="max-width: 900px; margin: 0 auto 3rem; text-align: center;">
+        <h3 style="color: #e7c44c; font-size: 1.4rem; margin-bottom: 1.2rem; font-family: 'Montserrat', sans-serif;">What you'll find:</h3>
+        
+        <div style="display: flex; flex-direction: column; gap: 0.8rem; max-width: 700px; margin: 0 auto; text-align: left;">
+            
+            <div style="display: flex; align-items: center; gap: 0.8rem;">
+                <i class="fas fa-check-circle" style="color: #e7c44c; font-size: 1.1rem; flex-shrink: 0;"></i>
+                <p style="margin: 0; color: #fff; font-size: 1.1rem;">Swing, sliding, over head, and automated gate systems</p>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 0.8rem;">
+                <i class="fas fa-check-circle" style="color: #e7c44c; font-size: 1.1rem; flex-shrink: 0;"></i>
+                <p style="margin: 0; color: #fff; font-size: 1.1rem;">Decorative and security fencing</p>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 0.8rem;">
+                <i class="fas fa-check-circle" style="color: #e7c44c; font-size: 1.1rem; flex-shrink: 0;"></i>
+                <p style="margin: 0; color: #fff; font-size: 1.1rem;">Gate operator installations and access control setups</p>
+            </div>
+            
+            <div style="display: flex; align-items: center; gap: 0.8rem;">
+                <i class="fas fa-check-circle" style="color: #e7c44c; font-size: 1.1rem; flex-shrink: 0;"></i>
+                <p style="margin: 0; color: #fff; font-size: 1.1rem;">Before-and-after photos of repairs and upgrades</p>
+            </div>
+        </div>
+        
+        <p style="color: #fff; max-width: 700px; margin: 2rem auto 0; font-family: 'Raleway', sans-serif; font-size: 1.1rem; font-style: italic;">Every project is built to last and tailored to fit the property, purpose, and style of our clients.</p>
+    </div>
+    <style>
+      /* Project grid styling */
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      
+      @media (max-width: 900px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+          max-width: 450px;
+        }
+      }
+      
+      /* Project card hover effects */
+      .project-card {
+        transition: all 0.3s ease;
+      }
+      
+      /* Lightbox overlay */
+      #gallery-lightbox { 
+        display: none; 
+        position: fixed; 
+        z-index: 10000; 
+        top: 0; 
+        left: 0; 
+        width: 100vw; 
+        height: 100vh; 
+        justify-content: center; 
+        align-items: center; 
+      }
+      
+      .lightbox-overlay { 
+        position: absolute; 
+        top: 0; 
+        left: 0; 
+        width: 100vw; 
+        height: 100vh; 
+        background: rgba(0,0,0,0.85); 
+        backdrop-filter: blur(5px); 
+      }
+      
+      .lightbox-content { 
+        position: relative; 
+        z-index: 2; 
+        background: var(--secondary); 
+        padding: 2rem; 
+        border-radius: 12px; 
+        border: 2px solid var(--primary);
+        box-shadow: 0 8px 32px rgba(0,0,0,0.5); 
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        max-width: 90vw;
+      }
+      
+      .lightbox-img { 
+        max-width: 85vw; 
+        max-height: 75vh; 
+        border-radius: 10px; 
+        box-shadow: 0 2px 12px rgba(0,0,0,0.3); 
+      }
+      
+      .lightbox-close { 
+        position: absolute; 
+        top: 0.5em; 
+        right: 1em; 
+        font-size: 2rem; 
+        color: var(--primary); 
+        cursor: pointer; 
+        z-index: 10; 
+        transition: all var(--transition-fast);
+      }
+      
+      .lightbox-close:hover {
+        color: var(--accent);
+        transform: scale(1.2);
+      }
+      
+      .lightbox-caption {
+        margin-top: 1rem;
+        color: var(--text);
+        text-align: center;
+        max-width: 80%;
+      }
+      
+      .lightbox-caption h4 {
+        color: var(--primary);
+        margin-bottom: 0.5rem;
+      }
+      
+    </style>
+
+    <h3 style="color: #e7c44c; margin: 3rem 0 1.5rem; text-align: center; font-family: 'Montserrat', sans-serif; font-weight: 700; text-transform: uppercase; position: relative;">
+      RECENT PROJECTS
+      <span style="display: block; width: 100px; height: 3px; background: #e7c44c; margin: 0.8rem auto 0;"></span>
+    </h3>
+    
+    <div style="max-width: 800px; margin: 0 auto 2rem; text-align: center;">
+      <p style="color: #fff; font-size: 1.1rem; margin-bottom: 1rem;">Browse through our portfolio of recently completed gate installations and repairs across San Diego County.</p>
+      <h4 style="color: #e7c44c; font-size: 1.3rem; margin-bottom: 1rem; font-weight: 600;">Swipe or hover to pause</h4>
+    </div>
+    
+    <!-- First row of projects - left to right -->
+    <div class="project-scroll-container" style="max-width: 100%; margin: 0 auto 2rem; overflow: hidden; position: relative;">
+        <div class="project-scroll-track scroll-left-to-right" style="display: flex; padding: 1rem; animation: scrollLeftToRight 25s ease-in-out infinite; will-change: transform;">
+            <!-- Job1 Card -->
+            <div class="project-card" data-src="images/Job1.1.jpeg" data-title="Ranch Estate Gate" data-desc="Automated security gate with premium finishes - San Diego" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job1.1.jpeg" alt="Ranch Estate Security Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Ranch Estate Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Automated security gate with premium finishes</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">San Diego</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Job2 Card -->
+        <div class="project-card" data-src="images/Job2.jpeg" data-title="Commercial Security Gate" data-desc="Heavy-duty sliding gate with keypad access system - San Diego" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job2.jpeg" alt="Commercial Security Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Commercial Security Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Heavy-duty sliding gate with keypad access system</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Commercial</span>
+                    <span style="font-size: 0.9rem; color: #fff;">San Diego</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Job3 -->
+        <div class="project-card" data-src="images/Job3.jpeg" data-title="Ornate Entry Gate" data-desc="Wrought iron gate with automated swing operation - La Jolla" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job3.jpeg" alt="Residential Driveway Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Ornate Entry Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Wrought iron gate with automated swing operation</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                    <span style="font-size: 0.9rem; color: #fff;">La Jolla</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Job4 -->
+        <div class="project-card" data-src="images/Job4.jpeg" data-title="Industrial Security Gate" data-desc="Heavy-duty sliding gate with access control system - Miramar" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job4.jpeg" alt="Modern Commercial Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Industrial Security Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Heavy-duty sliding gate with access control system</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Industrial</span>
+                    <span style="font-size: 0.9rem; color: #fff;">Miramar</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Job5 -->
+        <div class="project-card" data-src="images/Job5.jpeg" data-title="Contemporary Gate" data-desc="Modern design with premium brushed metal finish - Coronado" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job5.jpeg" alt="Modern Residential Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Contemporary Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Modern design with premium brushed metal finish</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                    <span style="font-size: 0.9rem; color: #fff;">Coronado</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Job6 -->
+        <div class="project-card" data-src="images/Job6.jpeg" data-title="Luxury Entry Gate" data-desc="Ornate design with wireless entry system - Rancho Santa Fe" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job6.jpeg" alt="Estate Entry Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Luxury Entry Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Ornate design with wireless entry system</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                    <span style="font-size: 0.9rem; color: #fff;">Rancho Santa Fe</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Job7 -->
+        <div class="project-card" data-src="images/Job7.jpeg" data-title="HOA Community Gate" data-desc="Dual-gate system with tenant management - Carlsbad" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job7.jpeg" alt="Commercial Property Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">HOA Community Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Dual-gate system with tenant management</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Commercial</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Carlsbad</span>
+                    </div>
+                </div>
+        </div>
+        
+        <!-- Job8 -->
+        <div class="project-card" data-src="images/Job8.jpeg" data-title="Pedestrian Entry Gate" data-desc="Custom swing gate with unique design elements - Del Mar" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job8.jpeg" alt="Custom Pedestrian Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Pedestrian Entry Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Custom swing gate with unique design elements</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Del Mar</span>
+                    </div>
+                </div>
+        </div>
+        
+        <!-- Duplicated cards for continuous scrolling - first set -->
+        <div class="project-card" data-src="images/Job1.1.jpeg" data-title="Ranch Estate Gate" data-desc="Automated security gate with premium finishes - San Diego" style="min-width: 320px; max-width: 320px;">
+            <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                <img src="images/Job1.1.jpeg" alt="Ranch Estate Security Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+            </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Ranch Estate Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Automated security gate with premium finishes</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                    <span style="font-size: 0.9rem; color: #fff;">San Diego</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" data-src="images/Job2.jpeg" data-title="Commercial Security Gate" data-desc="Heavy-duty sliding gate with keypad access system - San Diego" style="min-width: 320px; max-width: 320px;">
+            <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                <img src="images/Job2.jpeg" alt="Commercial Security Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+            </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Commercial Security Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Heavy-duty sliding gate with keypad access system</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Commercial</span>
+                    <span style="font-size: 0.9rem; color: #fff;">San Diego</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card" data-src="images/Job3.jpeg" data-title="Ornate Entry Gate" data-desc="Wrought iron gate with automated swing operation - La Jolla" style="min-width: 320px; max-width: 320px;">
+            <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                <img src="images/Job3.jpeg" alt="Residential Driveway Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+            </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Ornate Entry Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Wrought iron gate with automated swing operation</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                    <span style="font-size: 0.9rem; color: #fff;">La Jolla</span>
+                </div>
+            </div>
+        </div>
+            
+        <div class="project-card" data-src="images/Job4.jpeg" data-title="Industrial Security Gate" data-desc="Heavy-duty sliding gate with access control system - Miramar" style="min-width: 320px; max-width: 320px;">
+            <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                <img src="images/Job4.jpeg" alt="Modern Commercial Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+            </div>
+            <div class="project-details" style="padding: 1.5rem;">
+                <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Industrial Security Gate</h4>
+                <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Heavy-duty sliding gate with access control system</p>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Industrial</span>
+                    <span style="font-size: 0.9rem; color: #fff;">Miramar</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Second row of projects - right to left -->
+    <div class="project-scroll-container" style="max-width: 100%; margin: 0 auto 4rem; overflow: hidden; position: relative;">
+        <div class="project-scroll-track scroll-right-to-left" style="display: flex; padding: 1rem; animation: scrollRightToLeft 25s ease-in-out infinite; will-change: transform; justify-content: flex-start;">
+            <!-- Second row: Job5 Card -->
+            <div class="project-card" data-src="images/Job5.jpeg" data-title="Contemporary Gate" data-desc="Modern design with premium brushed metal finish - Coronado" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job5.jpeg" alt="Modern Residential Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Contemporary Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Modern design with premium brushed metal finish</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Coronado</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second row: Job6 Card -->
+            <div class="project-card" data-src="images/Job6.jpeg" data-title="Luxury Entry Gate" data-desc="Ornate design with wireless entry system - Rancho Santa Fe" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job6.jpeg" alt="Estate Entry Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Luxury Entry Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Ornate design with wireless entry system</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Rancho Santa Fe</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second row: Job7 Card -->
+            <div class="project-card" data-src="images/Job7.jpeg" data-title="HOA Community Gate" data-desc="Dual-gate system with tenant management - Carlsbad" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job7.jpeg" alt="Commercial Property Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">HOA Community Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Dual-gate system with tenant management</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Commercial</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Carlsbad</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second row: Job8 Card -->
+            <div class="project-card" data-src="images/Job8.jpeg" data-title="Pedestrian Entry Gate" data-desc="Custom swing gate with unique design elements - Del Mar" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job8.jpeg" alt="Custom Pedestrian Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Pedestrian Entry Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Custom swing gate with unique design elements</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Del Mar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Second row: duplicated cards for seamless loop -->
+            <div class="project-card" data-src="images/Job5.jpeg" data-title="Contemporary Gate" data-desc="Modern design with premium brushed metal finish - Coronado" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job5.jpeg" alt="Modern Residential Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Contemporary Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Modern design with premium brushed metal finish</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Coronado</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-src="images/Job6.jpeg" data-title="Luxury Entry Gate" data-desc="Ornate design with wireless entry system - Rancho Santa Fe" style="min-width: 320px; max-width: 320px;">
+                <div class="img-container" style="overflow: hidden; position: relative; aspect-ratio: 1/1;">
+                    <img src="images/Job6.jpeg" alt="Estate Entry Gate" style="width:100%; height: 100%; object-fit: cover; transition: all 0.5s ease; filter: saturate(1.1);">
+                    <div class="project-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 50%, transparent 100%); opacity: 0.7; transition: opacity 0.3s ease;"></div>
+                </div>
+                <div class="project-details" style="padding: 1.5rem;">
+                    <h4 style="margin: 0 0 0.5rem; color: #e7c44c; font-weight: 700; font-size: 1.2rem;">Luxury Entry Gate</h4>
+                    <p style="margin: 0 0 1rem; color: #fff; font-size: 1rem;">Ornate design with wireless entry system</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 0.9rem; color: #e7c44c; font-weight: 600;">Residential</span>
+                        <span style="font-size: 0.9rem; color: #fff;">Rancho Santa Fe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Project Lightbox Modal -->
+    <div id="project-lightbox" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.9); z-index: 9999; justify-content: center; align-items: center;">
+        <div style="position: relative; max-width: 90%; max-height: 90%;">
+            <span id="lightbox-close" style="position: absolute; top: -40px; right: 0; color: #fff; font-size: 30px; cursor: pointer; z-index: 10000;">&times;</span>
+            <img id="lightbox-image" src="" alt="Project Image" style="max-width: 100%; max-height: 85vh; display: block; margin: 0 auto; border: 3px solid #e7c44c; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <div id="lightbox-caption" style="color: #fff; text-align: center; padding: 15px; font-size: 18px; max-width: 800px; margin: 15px auto 0;"></div>
+        </div>
+    </div>
+    
+    <style>
+        /* First row animation (left to right and back) */
+        @keyframes scrollLeftToRight {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(calc(-320px * 4 - 8rem)); } /* Width of 4 cards + margins */
+            100% { transform: translateX(0); }
+        }
+        
+        /* Second row animation (right to left and back) */
+        @keyframes scrollRightToLeft {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(calc(-320px * 4 - 8rem)); } /* Width of 4 cards + margins */
+            100% { transform: translateX(0); }
+        }
+        
+        .project-scroll-container {
+            position: relative;
+            max-width: 100%;
+            overflow: hidden;
+            margin: 0 auto 4rem;
+        }
+        
+        .project-scroll-track {
+            display: flex;
+            padding: 1rem;
+            animation: scrollProjects 60s linear infinite;
+            will-change: transform;
+        }
+        
+        .project-scroll-container:hover .project-scroll-track {
+            animation-play-state: paused;
+        }
+        
+        .project-card {
+            flex: 0 0 auto;
+            min-width: 320px;
+            max-width: 320px;
+            transition: all 0.3s ease;
+            background: rgba(0,0,0,0.5);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            position: relative;
+            border: 1px solid rgba(126, 75, 153, 0.3);
+            cursor: pointer;
+            margin-right: 2rem;
+            transform: scale(0.98);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px) scale(1.01);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            border-color: rgba(231, 196, 76, 0.6);
+        }
+        
+        .project-card:hover .img-container img {
+            transform: scale(1.05);
+            filter: saturate(1.2);
+        }
+        
+        .project-card:hover .project-overlay {
+            opacity: 0.5;
+        }
+        
+        /* Fade edges for better UX */
+        .project-scroll-container::before,
+        .project-scroll-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            width: 50px;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+        
+        .project-scroll-container::before {
+            left: 0;
+            background: linear-gradient(to right, rgba(0,0,0,0.7), transparent);
+        }
+        
+        .project-scroll-container::after {
+            right: 0;
+            background: linear-gradient(to left, rgba(0,0,0,0.7), transparent);
+        }
+
+        @media (max-width: 768px) {
+            .project-scroll-track.scroll-left-to-right {
+                animation-name: scrollLeftToRight;
+            }
+        
+            .project-scroll-track.scroll-right-to-left {
+                animation-name: scrollRightToLeft;
+                animation-delay: -30s; /* Start halfway through animation cycle */
+            }
+        }
+        .project-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.4s ease;
+        }
+        .project-card:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+    </style>
+    </div>
+</section>
+
+<!-- ================= SOCIAL MEDIA SECTION ================= -->
+<section id="social" class="main special" style="background: #181818; color: #fff; padding: 4rem 2rem;">
+    <header class="major">
+        <h2>Follow Us</h2>
+		<p style="margin-top:2rem;">Check our latest jobs &amp; updates on social media!</p>
+    </header>
+    <div class="social-icons">
+    <a href="https://www.facebook.com/people/TnN-Gate-Works/61576313544056/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/tnn_gate_works/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.yelp.com/writeareview/biz/8P8lfxiiutNX9OKEVANtAQ?review_origin=writeareview-search" target="_blank" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+    <a href="mailto:tnngateworks@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    <a href="tel:619-663-0615" aria-label="Phone"><i class="fas fa-phone"></i></a>
+
+</div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="main special" style="background: #232323; color: #fff; padding: 4rem 2rem;">
+    <header class="major">
+        <h2>Get in Touch</h2>
+        <div style="width: 200px; height: 4px; background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%); margin: 0 auto; border-radius: 2px; margin-top: 0.5rem;"></div>
+    </header>
+    <div style="max-width: 600px; margin: 0 auto; background: rgba(0,0,0,0.2); padding: 2rem; border-radius: 12px; box-shadow: var(--shadow-medium); border: 1px solid var(--accent-dark);">
+        <ul style="list-style:none; padding:0; font-size:1.2rem; display: flex; flex-direction: column; gap: 1rem;">
+            <li>
+                <strong style="color: var(--primary); margin-right: 0.5rem;">Phone:</strong> 
+                <a href="tel:6196630615" style="color:var(--accent-light); transition: all var(--transition-fast); text-decoration: none; position: relative; padding-bottom: 2px;">619-663-0615
+                    <span style="position: absolute; bottom: 0; left: 0; width: 100%; height: 1px; background: var(--primary); transform: scaleX(0); transform-origin: right; transition: transform 0.3s ease;"></span>
+                </a>
+            </li>
+            <li>
+                <strong style="color: var(--primary); margin-right: 0.5rem;">Email:</strong> 
+                <a href="mailto:TnNGateWorks@gmail.com" style="color:var(--accent-light); transition: all var(--transition-fast); text-decoration: none; position: relative; padding-bottom: 2px;">TnNGateWorks@gmail.com
+                    <span style="position: absolute; bottom: 0; left: 0; width: 100%; height: 1px; background: var(--primary); transform: scaleX(0); transform-origin: right; transition: transform 0.3s ease;"></span>
+                </a>
+            </li>
+            <li>
+                <strong style="color: var(--primary); margin-right: 0.5rem;">Service Area:</strong> 
+                <span style="color: var(--text);">San Diego &amp; surrounding areas</span>
+            </li>
+        </ul>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="https://ember-link.com/card/8zrvj.vcf" class="button scrolly gold-btn" style="background: linear-gradient(165deg, #fff4d4 0%, #e7c44c 48%, #b39329 50%, #e7c44c 52%, #f8e698 100%); color: #232323 !important; border: 1px solid rgba(255,255,255,0.5); min-width: 240px; width: auto; font-size: 0.9rem; font-weight: 600; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.3), inset 0 1px 2px rgba(255,255,255,0.7), inset 0 -1px 2px rgba(0,0,0,0.1); padding: 0.85em 1.5em; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; text-shadow: 0 1px 1px rgba(255,255,255,0.5); letter-spacing: 2px; outline: none; overflow: hidden; background-size: 200% 100%; background-position: center; position: relative; text-transform: uppercase;">
+                <i class="fas fa-address-card" style="margin-right: 0.5rem;"></i>Save our contact
+            </a>
+            <p style="font-size: 0.8rem; margin-top: 1rem; color: #999; font-style: italic;">Add us to your phone contacts with one click</p>
+        </div>
+    </div>
+    <style>
+        #contact ul li a:hover {
+            color: var(--primary) !important;
+        }
+        #contact ul li a:hover span {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+        footer a:hover {
+            color: var(--primary) !important;
+        }
+        /* Fix any mobile responsiveness */
+        @media (max-width: 768px) {
+            .hero-btn {
+                width: 115px;
+                font-size: 0.8rem;
+                padding: 0.75em 0.6em;
+            }
+            .hero-btn-group {
+                gap: 0.35rem;
+            }
+            h2 {
+                font-size: 2rem !important;
+            }
+            .social-icons {
+                gap: 0.75rem;
+            }
+            .social-icons a {
+                width: 3rem;
+                height: 3rem;
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="footer" style="position: relative; padding: 2.5rem 2rem; background: linear-gradient(135deg, #232323 50%, var(--secondary-light) 120%); color: var(--text-dark); text-align: center; border-top: 4px solid var(--primary);">
+    <div style="max-width: 1200px; margin: 0 auto; position: relative; z-index: 2;">
+        <div style="display: flex; flex-direction: column; gap: 1.5rem; align-items: center;">
+            <img src="images/TNNG_Logo.jpg" alt="TnN Gate Works Logo" style="max-width: 100px; border-radius: 8px; margin-bottom: 1rem;">
+            <div style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+                <span style="color: var(--primary); font-family: 'Montserrat', sans-serif; letter-spacing: 1px;"><span class="tnn-brand">T<span class="middle-n">n</span>N</span> Gate Works</span> &copy; 2025 &nbsp;|&nbsp; 
+                <span style="opacity: 0.8;">All Rights Reserved</span> &nbsp;|&nbsp; 
+                <span style="color: var(--accent-light); font-size: 0.85rem;">Built by Ember-Link LLC</span>
+            </div>
+            
+            <div style="font-size: 0.85rem; opacity: 0.7;">
+                <a href="tel:6196630615" style="color: var(--text-dark); text-decoration: none; margin: 0 10px; transition: color 0.2s ease;">619-663-0615</a> • 
+                <a href="mailto:TnNGateWorks@gmail.com" style="color: var(--text-dark); text-decoration: none; margin: 0 10px; transition: color 0.2s ease;">TnNGateWorks@gmail.com</a>
+            </div>
+        </div>
+        
+        <!-- Subtle design element -->
+        <div style="position: absolute; bottom: -15px; left: 50%; transform: translateX(-50%); width: 150px; height: 1px; background: linear-gradient(90deg, transparent, var(--primary), transparent);"></div>
+    </div>
+    
+    <!-- Subtle glow effect -->
+    <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 50px; background: linear-gradient(0deg, rgba(0,0,0,0.3), transparent); opacity: 0.5;"></div>
+</footer>
+<!-- END CUSTOM ONE-PAGE LAYOUT -->
+<!-- =================== -->
+<!-- All content areas above are clearly commented for easy updates. Replace images, text, and links as needed. -->
+
+<!-- Copyright -->
+<div id="copyright" style="text-align: center; padding: 1rem 0; background: #181818;">
+    <p style="margin: 0; color: #888; font-size: 0.85rem;">&copy; <span class="tnn-brand">T<span class="middle-n">n</span>N</span> Gate Works 2025. All Rights Reserved.</p>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrollex.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script>
+    // Expandable/collapsible service cards functionality
+    document.addEventListener('DOMContentLoaded', function() {
+        const expandableHeaders = document.querySelectorAll('.expandable-header');
+        
+        expandableHeaders.forEach(header => {
+            header.addEventListener('click', function() {
+                const content = this.nextElementSibling;
+                const expandIcon = this.querySelector('.expand-icon i');
+                const isExpanded = content.style.maxHeight !== '0px' && content.style.maxHeight !== '';
+                
+                // Toggle content visibility
+                if (isExpanded) {
+                    // Collapse
+                    content.style.maxHeight = '0px';
+                    content.style.paddingTop = '0px';
+                    content.style.paddingBottom = '0px';
+                    expandIcon.className = 'fas fa-plus-circle';
+                } else {
+                    // Expand
+                    const contentHeight = content.scrollHeight + 40; // Add padding
+                    content.style.maxHeight = contentHeight + 'px';
+                    content.style.paddingTop = '2rem';
+                    content.style.paddingBottom = '2rem';
+                    expandIcon.className = 'fas fa-minus-circle';
+                }
+                
+                // Toggle icon rotation
+                const icon = this.querySelector('.expand-icon');
+                icon.style.transform = isExpanded ? 'rotate(0deg)' : 'rotate(180deg)';
+            });
+        });
+    });
+</script>
+<script src="assets/js/main.js"></script>
+<!-- Background is now static logo-based design -->
+<script src="assets/js/gallery-carousel.js"></script>
+
+<!-- Project Lightbox Functionality -->
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Page loading animation
+        const loader = document.createElement('div');
+        loader.id = 'page-loader';
+        loader.style.cssText = 'position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #181818; display: flex; justify-content: center; align-items: center; z-index: 10000; transition: opacity 0.6s ease, visibility 0.6s ease;';
+        
+        const loaderContent = document.createElement('div');
+        loaderContent.style.cssText = 'text-align: center;';
+        
+        const loaderLogo = document.createElement('img');
+        loaderLogo.src = 'images/TNNG_Logo_White.svg';
+        loaderLogo.alt = 'TnN Gate Works Logo';
+        loaderLogo.style.cssText = 'max-width: 150px; margin-bottom: 2rem;';
+        
+        const loaderBarContainer = document.createElement('div');
+        loaderBarContainer.style.cssText = 'width: 200px; height: 4px; background: rgba(255,255,255,0.1); border-radius: 4px; overflow: hidden; margin: 0 auto;';
+        
+        const loaderBar = document.createElement('div');
+        loaderBar.id = 'loader-bar';
+        loaderBar.style.cssText = 'width: 0; height: 100%; background: linear-gradient(90deg, #602d80 0%, #e7c44c 100%); transition: width 1.5s ease;';
+        
+        loaderBarContainer.appendChild(loaderBar);
+        loaderContent.appendChild(loaderLogo);
+        loaderContent.appendChild(loaderBarContainer);
+        loader.appendChild(loaderContent);
+        document.body.prepend(loader);
+        
+        // Animate the loader
+        setTimeout(() => {
+            document.getElementById('loader-bar').style.width = '100%';
+        }, 100);
+        
+        // Hide loader when page is fully loaded
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                document.getElementById('page-loader').style.opacity = '0';
+                document.getElementById('page-loader').style.visibility = 'hidden';
+            }, 1500);
+        });
+        
+        // Add animation to keyframes
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes pulse {
+                0% { transform: scale(1); }
+                100% { transform: scale(1.05); }
+            }
+        `;
+        document.head.appendChild(style);
+        loaderLogo.style.animation = 'pulse 1.5s infinite alternate ease-in-out';
+
+        // Project Lightbox Functionality
+        const projectCards = document.querySelectorAll('.project-card');
+        const lightbox = document.getElementById('project-lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxClose = document.getElementById('lightbox-close');
+        const scrollTracks = document.querySelectorAll('.project-scroll-track');
+        
+        // Animation state tracking
+        let animationState = {
+            isPlaying: true,
+            wasPlaying: true
+        };
+        
+        // Open lightbox when a project card is clicked
+        projectCards.forEach(card => {
+            card.addEventListener('click', function() {
+                // Save current animation state
+                animationState.wasPlaying = animationState.isPlaying;
+                
+                // Pause all scroll tracks
+                scrollTracks.forEach(track => {
+                    track.style.animationPlayState = 'paused';
+                });
+                animationState.isPlaying = false;
+                
+                // Get image src and details from data attributes
+                const imgSrc = this.getAttribute('data-src');
+                const title = this.getAttribute('data-title');
+                const description = this.getAttribute('data-desc');
+                
+                // Set lightbox content
+                lightboxImage.src = imgSrc;
+                lightboxCaption.innerHTML = `<h3 style="color: #e7c44c; margin-bottom: 10px;">${title}</h3><p>${description}</p>`;
+                
+                // Display lightbox
+                lightbox.style.display = 'flex';
+            });
+        });
+        
+        // Close lightbox when close button is clicked
+        lightboxClose.addEventListener('click', function() {
+            lightbox.style.display = 'none';
+            
+            // Resume animation if it was playing before
+            if (animationState.wasPlaying) {
+                scrollTracks.forEach(track => {
+                    track.style.animationPlayState = 'running';
+                });
+                animationState.isPlaying = true;
+            }
+        });
+        
+        // Close lightbox when clicking outside the image
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.style.display = 'none';
+                
+                // Resume animation if it was playing before
+                if (animationState.wasPlaying) {
+                    scrollTracks.forEach(track => {
+                        track.style.animationPlayState = 'running';
+                    });
+                    animationState.isPlaying = true;
+                }
+            }
+        });
+        
+        // Add hover pause functionality for each carousel
+        document.querySelectorAll('.project-scroll-container').forEach(container => {
+            container.addEventListener('mouseenter', function() {
+                const track = this.querySelector('.project-scroll-track');
+                track.style.animationPlayState = 'paused';
+                animationState.isPlaying = false;
+            });
+            
+            container.addEventListener('mouseleave', function() {
+                const track = this.querySelector('.project-scroll-track');
+                track.style.animationPlayState = 'running';
+                animationState.isPlaying = true;
+            });
+        });
+    });
+</script>
+</body>
+</html>
